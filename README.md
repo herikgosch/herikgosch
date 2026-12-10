@@ -1,136 +1,74 @@
 # Hi, I'm Hérik Gosch
 
-I work with **data analysis, automation, data pipelines, and business intelligence**, building practical solutions with Python, Excel, Power BI, and structured data workflows.
+**Business Intelligence & Data Automation Specialist**
 
-My projects focus on turning operational and commercial data into reliable, auditable, and reusable analytical solutions.
+I develop analytical and automated solutions that connect business intelligence, data engineering and operational decision support. My work combines Power BI, DAX, SQL and Python to transform data into reliable, traceable and actionable information.
 
-## What I work with
+## Areas of expertise
 
-* **Python** for data processing, automation, validation, and analytics
-* **Pandas** for transformation and analytical pipelines
-* **Excel / OpenPyXL** for automated reports and structured outputs
-* **Power BI** for business intelligence and data visualization
-* **Pytest** for automated testing and regression protection
-* **Git & GitHub** for version control and project organization
-* **GitHub Actions** for continuous integration and automated validation
-* Data quality, reconciliation, classification, and deterministic processing
+| Area | Focus |
+| --- | --- |
+| Business Intelligence | Power BI, DAX, semantic models, analytical dashboards and decision support |
+| Data Engineering | SQL, Oracle, ETL, data contracts, snapshots and quality controls |
+| Process Automation | Python, PowerShell, scheduled workflows and Microsoft Graph integrations |
+| Applied Analytics | Inventory coverage, production prioritization, demand analysis and commercial intelligence |
+| Applied AI | Natural-language analytical assistants and controlled, structured queries |
 
-## Featured Projects
+## Featured projects
 
-### [Product Master Data Pipeline](https://github.com/herikgosch/portfolio-pipeline-produtos)
+### [Commercial AI Assistant](https://github.com/herikgosch/portfolio-assistente-comercial-ia)
 
-A deterministic product master-data pipeline integrating multiple synthetic sources into a consolidated catalog.
+An analytical assistant that translates natural-language business questions into structured requests and returns reproducible results from synthetic commercial data.
 
-**Highlights:**
+**Python · Streamlit · AI-assisted interpretation · ABC analysis · Automated tests**
 
-* Multi-source data integration
-* Golden record generation
-* Attribute-level data lineage
-* Conflict resolution
-* Data-quality validation
-* Quarantine workflow
-* Excel, JSON, and JSONL outputs
-* Automated tests and CI
+### [Production Intelligence & Prioritization](https://github.com/herikgosch/portfolio-inteligencia-producao)
 
----
+Decision support for production planning, material availability, order prioritization and projected inventory requirements.
 
-### [Promotional Sales Analytics](https://github.com/herikgosch/portfolio-analytics-vendas)
+**Power BI · DAX · Python · Production planning · Material allocation**
 
-A sales and promotional analytics pipeline built with synthetic commercial data.
+### [Automated Data Pipeline](https://github.com/herikgosch/portfolio-pipeline-automatizado)
 
-**Highlights:**
+A reproducible ETL demonstration inspired by Oracle-to-SharePoint workflows, with data validation, change detection, idempotent publishing and audit logs. The public example uses local substitutes for enterprise integrations.
 
-* Campaign and product performance analysis
-* Revenue, quantity, margin, and discount metrics
-* Temporal comparison windows
-* Channel analysis
-* Inventory availability and stockout analysis
-* Promotional ABC classification
-* Excel and structured analytical outputs
-* Cross-platform automated testing
+**SQL · Python · ETL · SHA-256 · Data quality · Continuous integration**
 
----
+### [Product Lifecycle Intelligence](https://github.com/herikgosch/portfolio-gestao-inteligente-produtos)
 
-### [Product Classification Engine](https://github.com/herikgosch/portfolio-classificacao-produtos)
+Commercial decision support for product availability, inventory coverage, demand estimation, replenishment and product suspension or reactivation.
 
-A configurable rule engine for product classification with explainable decisions and data-quality controls.
+**Power BI · DAX · Python · Inventory analytics · Decision support**
 
-**Highlights:**
+## Additional technical focus
 
-* Declarative business rules
-* Deterministic rule priorities
-* Conflict detection
-* Explainable classifications
-* Data-quality scoring
-* Review-required workflows
-* Synthetic data
-* Automated tests and CI
+Power BI semantic model auditing and optimization, including measure dependency analysis, functional reachability, protected measures and controlled cleanup.
 
----
+## Technology stack
 
-### [Production Process Analytics](https://github.com/herikgosch/portfolio-producao-processos)
+| Category | Technologies |
+| --- | --- |
+| BI & Analytics | Power BI, DAX, Power Query, Excel |
+| Databases & Data | SQL, Oracle, SQLite, Pandas, OpenPyXL |
+| Development & Automation | Python, PowerShell, Streamlit, Microsoft Graph, SharePoint |
+| Engineering & Quality | Git, GitHub, GitHub Actions, unittest, pytest |
 
-An analytical project focused on production flows, operational exceptions, and process performance.
+## Additional portfolio projects
 
-**Highlights:**
+Earlier independent projects covering complementary data and analytics patterns:
 
-* Production order and stage analysis
-* Work-in-progress monitoring
-* Cycle-time metrics
-* Operational exception detection
-* Bottleneck identification
-* Excel and JSON reporting
-* Automated validation
+- [Product Master Data Pipeline](https://github.com/herikgosch/portfolio-pipeline-produtos) — multi-source integration, golden records and lineage.
+- [Promotional Sales Analytics](https://github.com/herikgosch/portfolio-analytics-vendas) — sales, campaign and promotional performance.
+- [Product Classification Engine](https://github.com/herikgosch/portfolio-classificacao-produtos) — explainable, deterministic classification rules.
+- [Production Process Analytics](https://github.com/herikgosch/portfolio-producao-processos) — production flows and operational exceptions.
+- [Inventory Balance Analytics](https://github.com/herikgosch/portfolio-saldo-estoque) — inventory consolidation and historical comparison.
 
----
+## Engineering principles
 
-### [Inventory Balance Analytics](https://github.com/herikgosch/portfolio-saldo-estoque)
+- Reproducible processing and explicit data-quality controls.
+- Automated validation, regression testing and version control.
+- Traceability, controlled publishing and safe failure handling.
+- Clear separation of analytical rules, data sources and outputs.
+- Responsible use of synthetic data and independent public demonstrations.
 
-A deterministic inventory consolidation and historical comparison pipeline.
-
-**Highlights:**
-
-* Inventory snapshot consolidation
-* Temporal balance comparison
-* Deterministic and idempotent processing
-* Automated Excel reporting
-* Synthetic datasets
-* Automated tests
-* Continuous integration
-
-## Technologies
-
-`Python` · `Pandas` · `OpenPyXL` · `Pytest` · `Power BI` · `Excel` · `Git` · `GitHub Actions`
-
-## Engineering Principles
-
-Across my projects, I prioritize:
-
-* Reproducible and deterministic processing
-* Explicit validation and fail-safe behavior
-* Automated regression testing
-* Data-quality controls
-* Traceability and auditability
-* Clear separation between source data, processing logic, and outputs
-* Synthetic data for public portfolio projects
-
-## Portfolio
-
-All repositories prefixed with **`portfolio-`** were developed specifically as public portfolio projects using synthetic data and independent implementations.
-
-They demonstrate patterns and technical approaches without exposing proprietary datasets, internal systems, or confidential business information.
-
-<!--
-**herikgosch/herikgosch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Public demonstrations use synthetic datasets or illustrative visuals as documented in each project. Enterprise integrations and production-specific implementations are not assumed to be part of the runnable demos.
