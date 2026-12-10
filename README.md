@@ -40,9 +40,11 @@ Commercial decision support for product availability, inventory coverage, demand
 
 **Power BI · DAX · Python · Inventory analytics · Decision support**
 
-## Additional technical focus
+### [Power BI Model Optimization](https://github.com/herikgosch/portfolio-otimizacao-power-bi)
 
-Power BI semantic model auditing and optimization, including measure dependency analysis, functional reachability, protected measures and controlled cleanup.
+Semantic model auditing and controlled measure cleanup, including DAX dependency mapping, functional reachability, protected measures and iterative validation. A documented historical case reduced the measure count from 1,174 to 556 (618 removed; 52.6%). This is a structural reduction, not a measured performance improvement.
+
+**Power BI · DAX · PBIP/TMDL · Python · Dependency graphs · Auditability**
 
 ## Technology stack
 
